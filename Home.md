@@ -1,1 +1,1 @@
-Welcome to the radix-vue wiki!
+Visit the documentation in [radix-vue.com/](https://www.radix-vue.com/)
